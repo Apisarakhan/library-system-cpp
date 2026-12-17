@@ -1,0 +1,4 @@
+BOOK|101|การเขียนโปรแกรมเชิงวัตถุด้วย C++|สมชาย ใจดี|Available|3
+BOOK|102|โครงสร้างข้อมูลและอัลกอริทึม|สมหญิง รักเรียน|Borrowed|2
+EBOOK|201|Clean Code ฉบับนักพัฒนา|Robert C. Martin|Available|12.5
+EBOOK|202|พื้นฐาน Design Patterns|Erich Gamma|Available|8.2
